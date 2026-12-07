@@ -4,50 +4,19 @@ package NivelIntermediario;
 public class Main {
     public static void main(String[] args) {
 
-        // Criar o ninja Naruto - Naruto é um OBJETO
-        // Objeto 1
-        Uzumaki Naruto = new Uzumaki();
-        Naruto.nome = "Naruto Uzumaki";
-        Naruto.aldeia = "Aldeia da Folha";
-        Naruto.idade = 17;
-        Naruto.ModoSabioAtivado();
+        Hokages Hashirama =  new Hokages();
+        Hashirama.idade = 45;
 
+        Hokages Tobirama = new Hokages("Tobirama Senju");
+        System.out.println(Tobirama.nome);
 
-        // Criar o ninja Sasuke Uchiha - Sasuke é um OBJETO
-        // Objeto 2
-        Uchiha Sasuke =  new Uchiha();
-        Sasuke.nome = "Sasuke Uchiha";
-        Sasuke.aldeia = "Aldeia da Folha";
-        Sasuke.idade = 18;
-        Sasuke.SharinganAtivado();
-        int quantoTempoFalta = Sasuke.anosParaSeTornarHokage(70);
-        System.out.println("Voce tem: " + Sasuke.idade + " anos, então falta no minimo: " + quantoTempoFalta + " anos para se tornar Hokage");
+        Hokages Hiruzem = new Hokages(40);
+        System.out.println(Hiruzem.idade);
 
-        // Criar Sakura Haruno - Sakura é um OBJETO
-        // Objeto 3
-        Haruno Sakura = new Haruno();
-        Sakura.nome = "Sakura Haruno";
-        Sakura.aldeia = "Aldeia da Folha";
-        Sakura.idade = 18;
-        Sakura.AtivarCura();
+        Hokages Minato = new Hokages("Minato Namikaze", 32, false);
+        System.out.println(Minato.vivoOuNao);
 
-        // Criar Hinata Hyuga - Hinata é um OBJETO
-        // Objeto 4
-        Hyuga Hinata = new Hyuga();
-        Hinata.nome = "Hinata Hyuga";
-        Hinata.aldeia = "Aldeia da Folha";
-        Hinata.idade = 18;
-        Hinata.PoderOcular();
-
-
-        Boruto Boruto = new Boruto();
-        Boruto.nome = "Boruto Hyuga Uzumaki";
-        Boruto.aldeia = "Aldeia da Folha";
-        Boruto.idade = 9;
-
-        Boruto.ModoSabioAtivado();
-        Boruto.AtivarOKarma();
-        Boruto.AtivarJougan();
+        Hokages Tsunade = new Hokages("Tsunada Senju", 32, true, "Aldeia da Folha", 17, 1543.55, 1.66);
 
 
         // Programação Orientada a Objeto - POO
